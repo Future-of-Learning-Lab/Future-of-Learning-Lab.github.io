@@ -24,6 +24,118 @@
     "award": false
   },
   {
+    "year": 2027,
+    "title": "What Do Medical Students Ask an AI Clinical Reasoning Tutor?",
+    "authors": "Khatri, V., Hicke, Y., Preston, M., Vanacore, K., & Kizilcec, R. F. (2027).",
+    "details": "In Companion Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK27). Poster. Forthcoming.",
+    "link": "",
+    "award": false
+  },
+  {
+    "year": 2027,
+    "title": "How Human Tutors Respond to Student Moves: A Lag Sequential Analysis of Online Mathematics Tutoring",
+    "authors": "Li, F., Zhou, Z., Kizilcec, R. F., Vanacore, K., & Dong, B. (2027).",
+    "details": "In Companion Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK27). Poster. Forthcoming.",
+    "link": "",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Experts Rise Where LLMs Disagree: Using Cross-Model Disagreement to Target Expert Effort in LLM Codebook Revision for Large-Scale Annotation",
+    "authors": "He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026).",
+    "details": "Preprint. arXiv:2609.26926.",
+    "link": "https://arxiv.org/abs/2609.26926",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions?",
+    "authors": "Tao, Y., Meyer, J., & Kizilcec, R. F. (2026).",
+    "details": "Preprint. arXiv:2609.23936.",
+    "link": "https://arxiv.org/abs/2609.23936",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Million Tutoring Moves (MTM): An Open Multimodal Dataset for the Science of Tutoring",
+    "authors": "Kizilcec, R. F., Vanacore, K., Zhou, Z., Pietrzak, D., Dias, J., Zhang, H., Ahtisham, B., Marland, J., Slama, R., Reich, J., & Koedinger, K. (2026).",
+    "details": "Preprint. arXiv:2605.08092.",
+    "link": "https://arxiv.org/abs/2605.08092",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "The Future of Feedback: How Can AI Help Transform Feedback to Be More Engaging, Effective, and Scalable?",
+    "authors": "Meyer, J., Köller, O., Jansen, T., Fleckenstein, J., Asher, M. W., Bichler, S., Brandl, L., Breitwieser, J., Cortina, K. S., Cukurova, M., Daumiller, M., Deininger, H., Fischer, F., Gašević, D., Grütter, J., Hilz, A., Jivet, I., Jovanović, J., Kizilcec, R. F., . . . Winstone, N. (2026).",
+    "details": "Preprint. arXiv:2603.12463.",
+    "link": "https://arxiv.org/abs/2603.12463",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Sandpiper: Orchestrated AI-Annotation for Educational Discourse at Scale",
+    "authors": "Hedley, D., Pietrzak, D., Dias, J., Burden, I., Ahtisham, B., Zhou, Z., Vanacore, K., Marland, J., Slama, R., Reich, J., Koedinger, K., & Kizilcec, R. F. (2026).",
+    "details": "Preprint. arXiv:2603.08406.",
+    "link": "https://arxiv.org/abs/2603.08406",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Optimizing LLM Annotation of Classroom Discourse through Multi-Agent Orchestration",
+    "authors": "Ahtisham, B., Vanacore, K., & Kizilcec, R. F. (2026).",
+    "details": "Preprint. arXiv:2603.13353.",
+    "link": "https://arxiv.org/abs/2603.13353",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Tutor Move Taxonomy: A Theory-Aligned Framework for Analyzing Instructional Moves in Tutoring",
+    "authors": "Zhou, Z., Vanacore, K., Thompson, T., St John, J., & Kizilcec, R. F. (2026).",
+    "details": "Preprint. arXiv:2603.05778.",
+    "link": "https://arxiv.org/abs/2603.05778",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Protecting and Promoting Human Agency in Education in the Age of Artificial Intelligence",
+    "authors": "Viberg, O., Cukurova, M., Kizilcec, R. F., Buckingham Shum, S., Demszky, D., Gašević, D., Jansen, T., Jivet, I., Jovanovic, J., Meyer, J., Murayama, K., Pardos, Z., Piech, C., Rummel, N., & Winstone, N. E. (2026).",
+    "details": "Preprint. arXiv:2602.20014.",
+    "link": "https://arxiv.org/abs/2602.20014",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Advancing 21st-Century Professional Competencies with Learning Analytics in the Age of Generative AI",
+    "authors": "Barthakur, A., Viberg, O., Kizilcec, R. F., Baker, R. S., & Dawson, S. (2026).",
+    "details": "Journal of Learning Analytics, 13, 1–6.",
+    "link": "https://doi.org/10.18608/jla.2026.9743",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "A Causal Framework for Estimating Heterogeneous Effects of On-Demand Tutoring",
+    "authors": "Vanacore, K., Thomas, D. R., Smith, D., Groot, B., Reich, J., & Kizilcec, R. F. (2026).",
+    "details": "In Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026) (pp. 6–17).",
+    "link": "https://doi.org/10.5281/zenodo.21039738",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "LLM Reasoning Predicts When Models Are Right: Evidence from Coding Classroom Discourse",
+    "authors": "Ahtisham, B., Vanacore, K., Zhou, Z., Lee, J., & Kizilcec, R. F. (2026).",
+    "details": "In Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026) (pp. 143–154).",
+    "link": "https://doi.org/10.5281/zenodo.21039952",
+    "award": false
+  },
+  {
+    "year": 2026,
+    "title": "Utility-Preserving De-Identification for Math Tutoring: Investigating Numeric Ambiguity in the MathEd-PII Benchmark Dataset",
+    "authors": "Zhou, Z., Vanacore, K., Ahtisham, B., Lee, J., Pietrzak, D., Hedley, D., Dias, J., Shaw, C., Schäfer, R., & Kizilcec, R. F. (2026).",
+    "details": "In Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026) (pp. 365–375).",
+    "link": "https://doi.org/10.5281/zenodo.21039941",
+    "award": false
+  },
+  {
     "year": 2026,
     "title": "Implementing MedSimAI: An AI-Driven Tool for Flexible, Low-Stakes Clinical Skills Training in Medical Schools",
     "authors": "Wong, F., Schindler, Z., Hicke, Y., Sewell, J. L., Chyan, A., Preston, M., Jack, A. G., Boscardin, C., Cardie, C., Kizilcec, R. F., & Cornes, S. (2026).",
@@ -237,6 +349,22 @@
     "authors": "Ahtisham, B., Vanacore, K., Lee, J., Zhou, Z., Pietrzak, D., & Kizilcec, R. F. (2026).",
     "details": "In Proceedings of the International Conference on Learning Analytics and Knowledge (LAK 2026).",
     "link": "https://arxiv.org/abs/2511.09785",
+    "award": false
+  },
+  {
+    "year": 2025,
+    "title": "Fundamental Mechanisms of Human Learning: Implications for Research and Practice in Education",
+    "authors": "Allen, S. E., Redish, A. D., & Kizilcec, R. F. (2025).",
+    "details": "Preprint. arXiv:2509.17202.",
+    "link": "https://arxiv.org/abs/2509.17202",
+    "award": false
+  },
+  {
+    "year": 2025,
+    "title": "Investigating Student Interaction Patterns with Large Language Model-Powered Course Assistants in Computer Science Courses",
+    "authors": "Liu, C., Hoang, L., Stolman, A., Kizilcec, R. F., & Wu, B. (2025).",
+    "details": "Preprint. arXiv:2509.08862.",
+    "link": "https://arxiv.org/abs/2509.08862",
     "award": false
   },
   {
