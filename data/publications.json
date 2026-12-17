@@ -228,7 +228,7 @@
     "title": "The digital divide in generative AI: Evidence from large language model use in college admissions essays",
     "authors": "Lee, J., Borchers, C., Alvero, A. J., Joachims, T., & Kizilcec, R. F. (2026).",
     "details": "In Proceedings of the 13th ACM Conference on Learning@ Scale (L@S ’26).",
-    "link": "",
+    "link": "https://arxiv.org/abs/2602.17791",
     "award": false
   },
   {
@@ -329,18 +329,10 @@
   },
   {
     "year": 2026,
-    "title": "Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation",
+    "title": "Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation: LLM-Assisted and Gold-Label-Free Evaluation",
     "authors": "Lee, J., Vanacore, K., Zhou, Z., Ahtisham, B., Grutter, J., & Kizilcec, R. F. (2026).",
-    "details": "In Proceedings of the Annual Meeting of the Association for Computational Linguistics (ACL, under review).",
+    "details": "Preprint. arXiv:2601.12061.",
     "link": "https://arxiv.org/abs/2601.12061",
-    "award": false
-  },
-  {
-    "year": 2026,
-    "title": "The Digital Divide with Generative AI: Examining LLM Adoption and Lexical Convergence Across Socioeconomic Groups in College Admissions Essays",
-    "authors": "Lee, J., Bochers, C., Alvero, A. J., Joachims, T., & Kizilcec, R. F. (2026).",
-    "details": "Stanford Education Data Science Conference (under review).",
-    "link": "https://arxiv.org/abs/2602.17791",
     "award": false
   },
   {
