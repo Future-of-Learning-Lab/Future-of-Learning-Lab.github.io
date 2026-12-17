@@ -41,6 +41,14 @@
   },
   {
     "year": 2026,
+    "title": "Artificial Communication and Media Realism for College Admissions. In The Digitized Campus: Artificial Intelligence and Big Data in Higher Education (Chapter 8)",
+    "authors": "Galvez, S. M. N., Lee, J., Alvero, A. J., Stewart, S., Kizilcec, R. F., & Desiderio, A. (2026).",
+    "details": "F. Fernandez, N. H. Hutchens, R. D. Divaker, V. Miller, & B. H. LaBanc (Eds.). State University of New York Press.",
+    "link": "",
+    "award": false
+  },
+  {
+    "year": 2026,
     "title": "Experts Rise Where LLMs Disagree: Using Cross-Model Disagreement to Target Expert Effort in LLM Codebook Revision for Large-Scale Annotation",
     "authors": "He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026).",
     "details": "Preprint. arXiv:2609.26926.",
@@ -341,6 +349,14 @@
     "authors": "Ahtisham, B., Vanacore, K., Lee, J., Zhou, Z., Pietrzak, D., & Kizilcec, R. F. (2026).",
     "details": "In Proceedings of the International Conference on Learning Analytics and Knowledge (LAK 2026).",
     "link": "https://arxiv.org/abs/2511.09785",
+    "award": false
+  },
+  {
+    "year": 2025,
+    "title": "Implementing New Technology in Educational Systems. In Human-Technology Partnerships at Work (pp. 259-283)",
+    "authors": "Allen, S., Bardach, L., Jirout, J., Mackey, A., McCoy, D., Pesando, L. M., & Kizilcec, R. F. (2025).",
+    "details": "T. S. Behrend (Ed.). Cambridge University Press.",
+    "link": "https://doi.org/10.1017/9781009348157",
     "award": false
   },
   {
