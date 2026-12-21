@@ -1,6 +1,22 @@
 [
   {
     "year": 2027,
+    "title": "Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions?",
+    "authors": "Tao, Y., Meyer, J., & Kizilcec, R. F. (2027).",
+    "details": "In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27). Forthcoming.",
+    "link": "https://arxiv.org/abs/2609.23936",
+    "award": false
+  },
+  {
+    "year": 2027,
+    "title": "From Written Response to Dialogue with AI: How Activity Format, Interaction Modality, and Language Impact Student Learning and Participation",
+    "authors": "Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (2027).",
+    "details": "In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27). Forthcoming.",
+    "link": "https://arxiv.org/abs/2610.07483",
+    "award": false
+  },
+  {
+    "year": 2027,
     "title": "Examining Variation in How Guided AI Tutors Resolve Student Impasses",
     "authors": "Ahtisham, B., Vanacore, K. P., Napoli, A., Arens, J., Ionova, K., Cohn, C., Salehi, S., & Kizilcec, R. F. (2027).",
     "details": "In Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK27). Full research paper. Forthcoming.",
@@ -45,14 +61,6 @@
     "authors": "He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026).",
     "details": "Preprint. arXiv:2609.26926.",
     "link": "https://arxiv.org/abs/2609.26926",
-    "award": false
-  },
-  {
-    "year": 2026,
-    "title": "Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions?",
-    "authors": "Tao, Y., Meyer, J., & Kizilcec, R. F. (2026).",
-    "details": "Preprint. arXiv:2609.23936.",
-    "link": "https://arxiv.org/abs/2609.23936",
     "award": false
   },
   {
@@ -157,14 +165,6 @@
     "authors": "Alvero, AJ., Dennison, D. V., Crespin, A., Kim, H., Regla-Vargas, A., Akerkar, A., McNealy, J., & Kizilcec, R. F. (2026).",
     "details": "Preprint. arXiv:2610.22553.",
     "link": "https://arxiv.org/abs/2610.22553",
-    "award": false
-  },
-  {
-    "year": 2026,
-    "title": "From Written Response to Dialogue with AI: How Activity Format, Interaction Modality, and Language Impact Student Learning and Engagement",
-    "authors": "Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (2026).",
-    "details": "Preprint. arXiv:2610.07483.",
-    "link": "https://arxiv.org/abs/2610.07483",
     "award": false
   },
   {
