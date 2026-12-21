@@ -1,6 +1,14 @@
 [
   {
     "year": 2027,
+    "title": "aCADemy: Guided Reflection on Fabrication-centric CAD Decisions Through AI",
+    "authors": "Feng, S., Pan, W., Gao, Y., Batra, R., Kizilcec, R. F., & Roumen, T. J. (2027).",
+    "details": "In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27). Forthcoming.",
+    "link": "",
+    "award": false
+  },
+  {
+    "year": 2027,
     "title": "Think Before You Accept: Can Written Justification Reduce Uncritical Uptake of AI Writing Suggestions?",
     "authors": "Tao, Y., Meyer, J., & Kizilcec, R. F. (2027).",
     "details": "In Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27). Forthcoming.",
