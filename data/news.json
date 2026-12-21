@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "description": "Two papers accepted at CHI 2027: Yan Tao's study of whether written justification reduces uncritical uptake of AI writing suggestions, and Deepak Varuvel Dennison's study of how activity format, interaction modality, and language shape learning in dialogue with AI.",
+    "link": "https://arxiv.org/abs/2609.23936",
+    "linkText": "whether written justification reduces uncritical uptake of AI writing suggestions"
+  },
+  {
     "date": "2026-12-10",
     "description": "Two posters accepted at LAK27: Vedant Khatri's study of what medical students ask an AI clinical reasoning tutor, and Feiyan Li's lag sequential analysis of how human tutors respond to student moves in online math tutoring.",
     "link": "",
@@ -34,11 +40,5 @@
     "description": "New preprint led by AJ Alvero and Deepak Varuvel Dennison: Generative AI produces and transmits beauty bias.",
     "link": "https://arxiv.org/abs/2610.22553",
     "linkText": "Generative AI produces and transmits beauty bias"
-  },
-  {
-    "date": "2026-10-05",
-    "description": "New preprint led by Deepak Varuvel Dennison on how activity format, interaction modality, and language shape student learning and engagement in dialogue with AI.",
-    "link": "https://arxiv.org/abs/2610.07483",
-    "linkText": "New preprint"
   }
 ]
