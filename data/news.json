@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31",
+    "description": "New paper in Computer-Based Learning in Context with Ryan Baker, Yan Tao and colleagues: Adapt, Measure, Theorize, on generative AI and new research directions for computer-based learning.",
+    "link": "https://cblcjournal.org/en/viewer/abstract?id=KERD_a68cd8b7e",
+    "linkText": "Adapt, Measure, Theorize"
+  },
+  {
     "date": "2026-12-18",
     "description": "Three papers accepted at CHI 2027: Yan Tao's study of whether written justification reduces uncritical uptake of AI writing suggestions, Deepak Varuvel Dennison's study of how activity format, interaction modality, and language shape learning in dialogue with AI, and Shuo Feng's aCADemy, an AI system that prompts reflection on fabrication decisions in CAD.",
     "link": "https://arxiv.org/abs/2609.23936",
