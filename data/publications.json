@@ -65,6 +65,14 @@
   },
   {
     "year": 2026,
+    "title": "Adapt, Measure, Theorize: Generative AI and New Research Directions for Computer-Based Learning in Context",
+    "authors": "Baker, R. S., Kizilcec, R. F., Karimov, A., Martinez-Maldonado, R., Viberg, O., Kim, Y. J., Khosravi, H., & Tao, Y. (2026).",
+    "details": "Computer-Based Learning in Context, 8(1), 1–29.",
+    "link": "https://cblcjournal.org/en/viewer/abstract?id=KERD_a68cd8b7e",
+    "award": false
+  },
+  {
+    "year": 2026,
     "title": "Experts Rise Where LLMs Disagree: Using Cross-Model Disagreement to Target Expert Effort in LLM Codebook Revision for Large-Scale Annotation",
     "authors": "He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026).",
     "details": "Preprint. arXiv:2609.26926.",
